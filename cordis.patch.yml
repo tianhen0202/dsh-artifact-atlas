@@ -1,0 +1,6 @@
+# Artifact Atlas: one host plugin + one web client entry.
+# The host adds /api/artifact-atlas and derives artifacts from existing session logs.
+# The client adds the always-visible "产物" entry in every conversation header.
+- insert:
+    - id: dsh-artifact-atlas
+      name: 'dsh-artifact-atlas'
